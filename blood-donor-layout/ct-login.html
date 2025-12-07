@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Login Form</title>
+    <link rel="stylesheet" href="ct-login.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Roboto", sans-serif;
+        }
+
+        label {
+            margin-top: 20px;
+            margin-left: 30px;
+            font-size: 1.3rem;
+        }
+
+        hr {
+            margin-top: 20px;
+            width: 360px;
+            margin-left: 30px;
+            margin-bottom: 30px;
+        }
+
+        form {
+            margin: 100px 100px;
+        }
+
+        .txt {
+            color: firebrick;
+            font-weight: 700;
+            margin: 10px;
+            margin-left: 30px;
+        }
+
+        .btn-log {
+            background-color: red;
+            outline: none;
+            border: 2px solid firebrick;
+            padding: 10px 30px;
+            width: 350px;
+            color: white;
+            font-size: 1.2rem;
+            margin: 20px;
+            border-radius: 4px;
+        }
+
+        .para-txt {
+            margin: 30px;
+            width: 350px;
+            text-align: center;
+            margin-left: 5px;
+            font-size: 15px;
+            color: black;
+        }
+
+        .btn-dp {
+            background-color: green;
+            outline: none;
+            border: 2px solid seagreen;
+            padding: 10px 30px;
+            width: 350px;
+            color: white;
+            font-size: 1.2rem;
+            margin-left: 20px;
+            border-radius: 4px;
+        }
+
+        .title {
+            text-align: center;
+            margin-top: 30px;
+        }
+
+        .container {
+            display: flex;
+            margin-top: 50px;
+            margin-left: 460px;
+            margin-bottom: 50px;
+        }
+
+        .img {
+            margin-top: 120px;
+            width: 500px;
+        }
+
+        .adp{
+            text-decoration: none;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="logo">
+            <img src="images/logo_bld-removebg-preview.png" width="150">
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About Us</a></li>
+                <li><a href="#">Looking For Us</a></li>
+                <li><a href="#">Organs Donation</a></li>
+                <li><a href="#">Contact Us</a></li>
+            </ul>
+        </nav>
+        <input type="search" placeholder="search">
+        <img src="images/userplusicon.png" class="user-icon" width="30" height="30">
+    </header>
+    <h2 class="title">Login</h2>
+    <div class="container">
+        <form>
+            <label for="mail">Email:</label>
+            <hr>
+            <label for="pwd">PassWord: </label>
+            <hr>
+            <p class="txt">Forget Your Password?</p>
+            <button type="button" class="btn-log">Login</button>
+            <p class="para-txt">If you Have A Login Please
+                Create A Donor Profile, Using The Button Below.
+            </p>
+            <button class="btn-dp"><a href="donor-profile.html" class="adp">Create a Donor Profile</a></button>
+        </form>
+        <div class="img">
+            <img src="images/heart_img-removebg-preview.png">
+        </div>
+    </div>
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-col">
+                <h5>Quick Links</h5>
+                <a href="#">Home</a>
+                <a href="#">About</a>
+                <a href="#">Looking for Blood</a>
+                <a href="#">Blood Availability</a>
+                <a href="#">Blood Bank Directory</a>
+            </div>
+            <div class="footer-col">
+                <h5>Services</h5>
+                <a href="#">Want to Donate Blood</a>
+                <a href="#">Blood Donation Camps</a>
+                <a href="#">Donor Login</a>
+                <a href="#">About Blood Donation</a>
+                <a href="#">Register VBD Camp</a>
+            </div>
+            <div class="footer-col">
+                <h5>Other Links</h5>
+                <a href="#">Blood Bank Login</a>
+                <a href="#">Add your Blood Bank</a>
+            </div>
+            <div class="footer-col footer-contact">
+                <h5>Contact Info</h5>
+                <p>📍 8-2-686/DR/9, Banjara Hills, Hyderabad, Telangana 500034</p>
+                <p>📞 +91-869-011-0011</p>
+                <p>✉ bookingorgans@gmail.com</p>
+            </div>
+        </div>
+        <div class="social-icons">
+            <img src="https://cdn-icons-png.flaticon.com/512/733/733579.png" alt="Instagram" />
+            <img src="https://cdn-icons-png.flaticon.com/512/733/733547.png" alt="Twitter" />
+            <img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png" alt="X Logo" />
+            <img src="https://cdn-icons-png.flaticon.com/512/733/733553.png" alt="Facebook" />
+        </div>
+        <div class="copyright">
+            © 2008–2025 Organs booking service. All Rights Reserved
+        </div>
+</body>
+
+</html>

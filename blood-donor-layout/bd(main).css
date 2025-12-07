@@ -1,0 +1,298 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: whitesmoke;
+    font-family: "Roboto", sans-serif;
+    font-size: 20px;
+}
+
+header {
+    background-color: #be1010;
+
+    display: flex;
+    justify-content: space-between;
+}
+
+.logo {
+    text-align: left;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: white;
+    display: flex-inline;
+    padding: 10px 20px;
+    font-size: 20px;
+    flex-shrink: 0;
+}
+
+.search {
+    display: block;
+    background: #dcd4de;
+    border-radius: 8px;
+    padding: 9px 25px;
+    max-width: 130px;
+    margin: 10px;
+    flex-shrink: 0;
+}
+
+header .search input[type="search"] {
+    border: none;
+    background: transparent;
+    outline: none;
+    font-size: 13px;
+    color: #708090;
+    width: 100%;
+}
+
+.bg {
+    background-color: lightgray;
+}
+
+.dq {
+    background-color: lightgray;
+    justify-content: center;
+    align-items: center;
+    padding: 40px;
+}
+
+.donate-quote {
+    display: flex;
+}
+
+.btn {
+    background-color: crimson;
+    border: none;
+    border-radius: 3px;
+    padding: 10px;
+    color: white;
+    font-size: 20px
+}
+
+.sec1 {
+    text-align: center;
+
+}
+
+.container1 {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    justify-content: center;
+}
+
+.si {
+    background-color: white;
+    width: 250px;
+    height: 200px;
+    box-shadow: 3px 3px 3px grey;
+    border-radius: 5px;
+
+}
+
+.our-service {
+    width: 600px;
+    line-height: 1.5;
+    text-align: center;
+    position: relative;
+    left: 25%;
+}
+
+.blood {
+    background-color: #FF0000;
+    color: white;
+    display: flex;
+    flex-direction: row;
+    padding: 0px;
+    flex-wrap: nowrap;
+}
+
+b {
+    color: yellow;
+}
+
+.qus {
+    text-align: center;
+}
+
+p {
+    font-size: 20px;
+}
+
+.blood .bimg {
+    display: flex;
+    padding: 40px;
+    flex-wrap: nowrap;
+}
+
+.container {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    margin-top: 40px;
+}
+
+.ot {
+    text-align: center;
+}
+
+.organ-text {
+    font-size: 18px;
+    text-align: center;
+}
+
+.org1 {
+    background-color: lightgray;
+    padding: 30px;
+    border: 3px solid grey;
+    font-size: 16px;
+    text-align: center;
+}
+
+.orgheart {
+    width: 100px;
+    margin-top: -90px;
+    border-radius: 50%;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    border: 2px gray solid;
+}
+
+.orgtrans {
+    width: 100px;
+    margin-top: -90px;
+    border-radius: 50%;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    border: 2px gray solid;
+}
+
+/* Footer */
+footer {
+    background-color: #d90000;
+    color: white;
+    font-size: 20px;
+}
+
+footer .footer-container {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    max-width: 1100px;
+    margin: auto;
+    padding: 25px 0 10px 0;
+}
+
+footer .footer-col {
+    min-width: 150px;
+    margin: 10px;
+}
+
+footer .footer-col h5 {
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+footer .footer-col a {
+    color: white;
+    display: block;
+    margin-bottom: 5px;
+    text-decoration: none;
+}
+
+footer .footer-col a:hover {
+    text-decoration: underline;
+}
+
+footer .footer-contact p {
+    margin: 5px 0;
+}
+
+footer hr {
+    border-color: #990000;
+    margin-top: 10px;
+}
+
+footer .social-icons {
+    text-align: center;
+    margin: 5px 0 15px 0;
+}
+
+footer .social-icons img {
+    height: 18px;
+    width: 18px;
+    margin: 0 6px;
+    opacity: 0.8;
+    cursor: pointer;
+}
+
+footer .social-icons img:hover {
+    opacity: 1;
+}
+
+footer .copyright {
+    text-align: center;
+    font-size: 10px;
+    padding-bottom: 19px;
+    border-top: 1px solid #990000;
+}
+
+@media (max-width: 750px) {
+    .bg {
+        width: 400px;
+    }
+
+    .sec1 {
+        text-align: center;
+    }
+
+    .donate-quote .dq {
+        max-width: 100%;
+        text-align: center;
+    }
+
+    .container1 {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+        margin-left: 200px;
+        width: 900px;
+    }
+
+    .our-service {
+        position: relative;
+        left: 10%;
+        text-align: center;
+    }
+
+    .bld1 {
+        font-size: 12px;
+    }
+
+
+    .blood {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .container {
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+    .org1 {
+        flex-direction: column;
+        align-items: center;
+        width: 90%;
+        margin-bottom: 20px;
+    }
+
+    footer .footer-container {
+        flex-direction: column;
+        align-items: center;
+    }
+}

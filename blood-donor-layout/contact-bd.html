@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact blood donor</title>
+    <link rel="stylesheet" href="contact-bd.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+
+</head>
+
+<body>
+    <header>
+        <div class="logo"><img src="images/logo_bld-removebg-preview.png" width="100"></div>
+        </div>
+        <nav role="navigation" aria-label="Primary">
+            <a href="bd(main).html">Home</a>
+            <a href="aboutus.html">About Us</a>
+            <a href="look-bd.html">Looking For Blood</a>
+            <a href="look-bd.html">Organ Donation</a>
+            <a href="contact-bd.html" class="contact">Contact Us</a>
+        </nav>
+        <div class="header-right">
+            <input type="search" placeholder="Search" aria-label="Site search" />
+            <!-- User Icon -->
+            <svg class="user-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path
+                    d="M12 12c2.7 0 4.8-2.1 4.8-4.8S14.7 2.4 12 2.4 7.2 4.5 7.2 7.2 9.3 12 12 12zm0 2.4c-3.2 0-9.6 1.6-9.6 4.8v2.4h19.2v-2.4c0-3.2-6.4-4.8-9.6-4.8z" />
+            </svg>
+        </div>
+    </header>
+    <h1 class="title">Locations</h1>
+    <div class="controls">
+        <input type="location" placeholder="New Zealand, Wellington Region, 87">
+        <button type="button" class="btn-fnd">Find</button>
+        <input type="filter" placeholder="Show Filter">
+        <input type="image" src="images/filter.png" class="ft" width="40" height="40">
+        <input type="image" src="images/icons8-sort-down-50.png" class="dd" width="40" height="40">
+        <input type="list" placeholder="List">
+        <button class="map">Map</button><i class="fa-solid fa-location-dot" id="map"></i>
+
+
+    </div>
+    <div class="content-container" role="main">
+        <!-- Sidebar / Summary section -->
+        <aside class="sidebar" aria-label="Appointment navigation">
+            <h4>Summery</h4>
+            <section class="appointment" aria-label="Appointment steps">
+                <strong>Appointment</strong>
+                <div class="appointment-item">
+                    <!-- Location icon -->
+                    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                        <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z" />
+                    </svg>
+                    <span>Location</span>
+                </div>
+                <div class="appointment-item disabled">
+                    <!-- Calendar icon -->
+                    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                        <path
+                            d="M7 11h2v2H7v-2zm4 0h2v2h-2v-2zM19 4h-1V2h-2v2H8V2H6v2H5c-1.11 0-2 .89-2 2v12c0 1.1.89 2 2 2h14c1.11 0 2-.9 2-2V6c0-1.11-.89-2-2-2zM5 18V9h14v9H5z" />
+                    </svg>
+                    <span>Date & Time</span>
+                </div>
+                <div class="appointment-item disabled">
+                    <!-- Arrow Icon -->
+                    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                        <path d="M10 17l5-5-5-5v10z" />
+                    </svg>
+                    <span>Review your booking</span>
+                </div>
+            </section>
+        </aside>
+
+        <section class="locations-list" aria-label="Locations available">
+
+            <div class="locations-header">
+                <button class="distance-btn" aria-label="Sort by shortest distance">Shortest Distance</button>
+            </div>
+
+            <article class="location-item" aria-label="Location: WEL Mobile Chennai">
+                <img src="images/map.jfif" alt="Map of WEL Mobile Chennai" class="map-img" />
+                <div class="location-details">
+                    <div class="location-title">WEL Mobile - Chennai</div>
+                    <div class="location-address">Queen Street Chapel, 541 Queen Street, Levin, Chennai</div>
+                    <div class="blood-organ-buttons">
+                        <button class="blood-btn" aria-label="Blood donation">Blood</button>
+                        <button class="organ-btn" aria-label="Organ donation">Organ</button>
+                    </div>
+                    <div class="next-dates">Next Available Dates</div>
+                    <div class="date-login">
+                        <select aria-label="Select date for WEL Mobile Chennai">
+                            <option>Wed, 25 May</option>
+                        </select>
+                        <button class="login-btn" aria-label="Login for WEL Mobile Chennai date booking"><a href="ct-login.html">Login</a></button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="location-item" aria-label="Location: WEL Mobile Delhi">
+                <img src="images/map.jfif" alt="Map of WEL Mobile Delhi" class="map-img" />
+                <div class="location-details">
+                    <div class="location-title">WEL Mobile - Delhi</div>
+                    <div class="location-address">Queen Street Chapel, 541 Queen Street, Levin, Delhi</div>
+                    <div class="blood-organ-buttons">
+                        <button class="blood-btn" aria-label="Blood donation">Blood</button>
+                        <button class="organ-btn" aria-label="Organ donation">Organ</button>
+                    </div>
+                    <div class="next-dates">Next Available Dates</div>
+                    <div class="date-login">
+                        <select aria-label="Select date for WEL Mobile Delhi">
+                            <option>Sat, 229 May</option>
+                        </select>
+                        <button class="login-btn" aria-label="Login for WEL Mobile Delhi date booking"><a href="ct-login.html">Login</a></button>
+                    </div>
+                </div>
+            </article>
+
+        </section>
+    </div>
+
+    <section class="contact-details" aria-label="Contact Details">
+        <strong>Contact Details</strong>
+        <p>
+            Center For Development of Advanced Computing<br />
+            C-56/1, Anusandhan Bhawan , Sector-62, Noida, Uttar Pardesh-201307<br />
+            9650816031<br />
+            eraktkosh[at]cdac[dot]in
+        </p>
+        <p>
+            For Administrative queries<br />
+            Blood Cell, National Health Mission<br />
+            Ministry of Health & Family Welfare, New Delhi-110011
+        </p>
+    </section>
+    </main>
+    <footer>
+  <div class="footer-container" role="contentinfo">
+    <div class="footer-col">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Looking for Blood</a></li>
+        <li><a href="#">Blood Availability</a></li>
+        <li><a href="#">Blood Bank Directory</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Services</h4>
+      <ul>
+        <li><a href="#">Want to Donate Blood</a></li>
+        <li><a href="#">Blood Donation Camps</a></li>
+        <li><a href="#">Donor Login</a></li>
+        <li><a href="#">About Blood Donation</a></li>
+        <li><a href="#">Register VBD Camp</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Other Links</h4>
+      <ul>
+        <li><a href="#">Blood Bank Login</a></li>
+        <li><a href="#">Add your Blood Bank</a></li>
+      </ul>
+    </div>
+    <div class="footer-col footer-contact-info" aria-label="Contact Information">
+      <h4>Contact Info</h4>
+      <div>
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/></svg>
+        <span>8-2-686/DR/9, Banjara Hills, Hyderabad, Telangana 500034</span>
+      </div>
+      <div>
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.11-.21c1.21.49 2.53.76 3.88.76a1 1 0 011 1v3.75a1 1 0 01-1 1A18 18 0 013 6.25a1 1 0 011-1h3.75a1 1 0 011 1c0 1.35.26 2.67.76 3.88a1 1 0 01-.21 1.11z"/></svg>
+        <span>+91-869-011-0011</span>
+      </div>
+      <div>
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 4H4a2 2 0 00-2 2v12a2 2 0 002 2h16a2 2 0 002-2V6a2 2 0 00-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+        <span>bookingorgans@gmail.com</span>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div>© 2008–2025 Organs booking service. All Rights Reserved</div>
+    <div class="social-icons" aria-label="Social media links">
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 2C4.243 2 2 4.243 2 7v10c0 2.757 2.243 5 5 5h10c2.757 0 5-2.243 5-5V7c0-2.757-2.243-5-5-5H7zm10 3a1 1 0 110 2 1 1 0 010-2zM12 7a5 5 0 110 10 5 5 0 010-10z"/></svg>
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 7.5c-.6.3-1.25.5-1.95.6a3.59 3.59 0 001.57-1.99 7.03 7.03 0 01-2.3.88c-.67-.72-1.63-1.17-2.7-1.17-2.04 0-3.7 1.65-3.7 3.68 0 .29.03.57.1.84-3.07-.15-5.8-1.62-7.62-3.8a3.66 3.66 0 00-.5 1.86 3.68 3.68 0 001.64 3.06 3.63 3.63 0 01-1.68-.46v.05c0 1.78 1.27 3.25 2.96 3.59a3.67 3.67 0 01-1.67.06 3.69 3.69 0 003.44 2.55A7.33 7.33 0 015 17.9a7.36 7.36 0 01-.86-.05 10.27 10.27 0 005.56 1.63c6.67 0 10.32-5.53 10.32-10.32l-.01-.47A7.4 7.4 0 0019 7.5z"/></svg>
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M16.94 10.4l5.36-8.96-2.74 0-3.48 6.1-3.55-6.08h-2.77l4.91 8.66-4.26 7.1 2.79 0 2.84-4.67 3.74 4.75 2.29 0z"/></svg>
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 2h-3c-3.2 0-4 2.4-4 4.5v2.5H6v4h2v7h4v-7h3l1-4h-4V7.5c0-1 .4-1.5 1.5-1.5H15z"/></svg>
+    </div>
+  </div>
+</footer>
+</body>
+
+</html>

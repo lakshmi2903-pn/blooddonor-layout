@@ -1,0 +1,184 @@
+header {
+    background-color: red;
+    display: flex;
+    justify-content: space-around;
+}
+
+.logo {
+    margin-left: 0px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    margin: 10px;
+    padding: 20px 30px;
+    gap: 20px;
+    text-align: center;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-size: 20px;
+}
+
+input[type="search"] {
+    outline: none;
+    width: 250px;
+    height: 55px;
+    border-radius: 5px;
+    margin: 20px;
+}
+
+.user-icon {
+    margin-top: 30px;
+    margin-left: 10px;
+    margin-right: 20px;
+}
+
+/* Footer */
+footer {
+    background-color: #d90000;
+    color: white;
+    font-size: 20px;
+}
+
+footer .footer-container {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    max-width: 1100px;
+    margin: auto;
+    padding: 25px 0 10px 0;
+}
+
+footer .footer-col {
+    min-width: 150px;
+    margin: 10px;
+}
+
+footer .footer-col h5 {
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+footer .footer-col a {
+    color: white;
+    display: block;
+    margin-bottom: 5px;
+    text-decoration: none;
+}
+
+footer .footer-contact p {
+    margin: 5px 0;
+}
+
+footer hr {
+    border-color: #990000;
+    margin-top: 10px;
+}
+
+footer .social-icons {
+    text-align: center;
+    margin: 5px 0 15px 0;
+}
+
+footer .social-icons img {
+    height: 18px;
+    width: 18px;
+    margin: 0 6px;
+    opacity: 0.8;
+    cursor: pointer;
+}
+
+footer .social-icons img:hover {
+    opacity: 1;
+}
+
+footer .copyright {
+    text-align: center;
+    font-size: 10px;
+    padding-bottom: 19px;
+    border-top: 1px solid #990000;
+}
+
+@media (max-width:928px) {
+    body {
+        background-color: lawngreen;
+    }
+
+    form {
+        margin: 10px;
+        width: 300px;
+    }
+
+    .container {
+        margin-left: 10px;
+    }
+
+    .logo {
+        width: 80px;
+        margin-left: 0;
+    }
+
+    nav ul {
+        margin-left: 8px;
+    }
+
+    nav ul li a {
+        font-size: 16px;
+    }
+
+    input[type="search"] {
+        width: 100px;
+        margin-left: 6px;
+    }
+
+    .user-icon {
+        margin-left: 3px;
+        margin-right: 10px;
+    }
+}
+
+@media (max-width:728px) {
+    body {
+        background-color: plum;
+    }
+
+    form {
+        margin-left: 20px;
+        width: 230px;
+        font-size: 16px;
+    }
+
+    .container {
+        margin-left: 20px;
+    }
+
+    .img {
+        margin-top: 50px;
+    }
+
+    .logo {
+        width: 80px;
+        margin-left: 0;
+    }
+
+    nav ul {
+        margin-left: 8px;
+    }
+
+    nav ul li a {
+        font-size: 16px;
+    }
+
+    input[type="search"] {
+        width: 100px;
+        margin-left: 1px;
+    }
+
+    .user-icon {
+        margin-left: 1px;
+    }
+}
